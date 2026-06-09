@@ -1,3 +1,6 @@
+// Lab assignment 3 - Scrollable List
+// Group: Colin Schulte, Dylan Schulte
+
 import 'package:flutter/material.dart';
 
 // Affirmation class to store text and image path
